@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
- <a href="https://github.com/RivasTz/" target="_blank">@RivasTz</a> \ <a href="https://github.com/SukiiChu/" target="_blank">@SukiiChu</a> <a href="https://github.com/vivathesonicexefan/" target="_blank">@vivathesonicexefan</a> <a href="https://github.com/kweksaysquack/" target="blank">@kweksaysquack</a>
+ <a href="https://github.com/RivasTz/" target="_blank">@RivasTz</a> \ <a href="https://github.com/SukiiChu/" target="_blank">@SukiiChu</a> <a href="https://github.com/elisyaVIva" target="_blank">@elisyaVIva</a> <a href="https://github.com/kweksaysquack/" target="blank">@kweksaysquack</a>
 
  #
 
